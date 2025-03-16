@@ -1,0 +1,1 @@
+**Disclaimer**: n0name is an automated trading tool intended for use by experienced traders familiar with the risks of Futures Trading on Binance. Performance is not guaranteed, and users are responsible for configuring parameters and managing risks. Always conduct thorough testing before deploying in live markets.
