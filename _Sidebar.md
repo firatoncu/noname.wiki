@@ -1,0 +1,1 @@
+*This repository contains project n0name designed for automated Futures Trading on Binance. The bot leverages the Binance API to execute trades based on configurable parameters. Built with Python..*
